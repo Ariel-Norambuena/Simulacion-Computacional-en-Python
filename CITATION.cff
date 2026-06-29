@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this course material, please cite it as below."
+title: "Simulacion Computacional en Python"
+authors:
+  - family-names: "Norambuena"
+    given-names: "Ariel"
+version: "0.1.0"
+date-released: "2026-06-29"
+repository-code: "https://github.com/Ariel-Norambuena/Simulacion-Computacional-en-Python"
+keywords:
+  - computational simulation
+  - Python
+  - dynamical systems
+  - complex networks
+  - cellular automata
+  - fractals
+  - n-body systems

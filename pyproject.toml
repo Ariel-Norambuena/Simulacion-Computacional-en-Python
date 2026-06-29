@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simcompy-course"
+version = "0.1.0"
+description = "Material reproducible para un curso de simulacion computacional en Python."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Ariel Norambuena" }]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "matplotlib>=3.7",
+  "networkx>=3.1",
+  "plotly>=5.15",
+  "pygame>=2.5",
+  "ipywidgets>=8.0",
+  "ipympl>=0.9",
+  "jupyterlab>=4.0",
+  "notebook>=7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "nbformat>=5.10",
+  "nbqa>=1.9",
+  "pre-commit>=3.7",
+  "pytest>=8.0",
+  "ruff>=0.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+simcompy = ["py.typed"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
